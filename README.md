@@ -44,6 +44,14 @@
 </p>
 
 <h3 align="center">
+  Database
+</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff&style=for-the-badge">
+</p>
+
+<h3 align="center">
   Currently Learning
 </h3>
 
