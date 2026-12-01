@@ -61,6 +61,16 @@
 </p>
 
 <h3 align="center">
+  To Learn
+</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Three.js-000?logo=threedotjs&logoColor=fff&style=for-the-badge">
+</p>
+
+<h3 align="center">
   Tools
 </h3>
 
